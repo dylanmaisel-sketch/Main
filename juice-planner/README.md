@@ -13,7 +13,7 @@ Tells the juicer how many bottles of **Pure Greens, NOLA Greens and Roots** to p
 - **Window.** Monday's batch covers Mon–Thu. Friday's covers Fri–Sun. Bottles have a 5-day shelf life (made Monday, good through Friday).
 - **Forecast.** For each shop, juice and day, it averages the same weekday over the last 6 weeks of completed Square orders. Recent weeks count more (weights 3,3,2,2,1,1). In-store, kiosk and online orders are all included.
 - **Wellness Kits.** Each kit counts as one Roots plus one greens. Square doesn't record which greens the customer picks, so the greens are split by how NOLA and Pure sell at that shop.
-- **Buffer.** None (`buffer_pct` is 0, lowered from 10% on Nov 27, 2026 after plans ran about 20% above sales).
+- **Buffer.** 15% (`buffer_pct`). Set to 15% on Dec 11, 2026 (it was 10%, then 0% from Nov 27).
 - **Leftovers.** The juicer counts only bottles that don't expire by tomorrow, since anything expiring today or tomorrow is likely to go to waste. Counted bottles are subtracted, credited against sales through the day after tomorrow.
 - **Produce.** Produce weights (not ginger or lemon juice) are raised by `yield_pct` where the press gives less juice than the recipe sheet says (Roots: 71%, from 16 qt made vs 22.5 qt expected on Nov 6, 2026). Otherwise amounts match the recipe sheet exactly at its standard batch sizes (12/14 qt and 20 qt). Between and beyond those sizes they scale in a straight line. Weights round to ¼ lb. One bottle is 12 oz, so 8 bottles make 3 quarts.
 
