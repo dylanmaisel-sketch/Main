@@ -20,9 +20,9 @@
   "juice_order": ["Pure Greens", "NOLA Greens", "Roots"],
 
   "yield_pct": {
-    "_note": "Actual juice from the recipe sheet's produce, as % of the sheet's quarts. Roots: Nov 6 2026 made 16 qt from produce for 22.5 qt. Pure Greens: Dec 2026 made 9 qt from the 12 qt batch. NOLA Greens: Dec 18 2026 made 8.5 qt from produce for 15.4 qt.",
+    "_note": "Actual juice from the recipe sheet's produce, as % of the sheet's quarts. Roots: Nov 6 2026 made 16 qt from produce for 22.5 qt. Pure Greens: Dec 2026 made 9 qt from the 12 qt batch. NOLA Greens: Dec 18 2026 made 8.5 qt from produce for 15.4 qt (55%); set to 70% until more batches confirm.",
     "Pure Greens": 75,
-    "NOLA Greens": 55,
+    "NOLA Greens": 70,
     "Roots": 71
   },
 
