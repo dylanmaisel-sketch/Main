@@ -1,48 +1,4 @@
 date,location,item,qty
-2026-10-23,Girod Street,NOLA Greens,4.0
-2026-10-23,Girod Street,Pure Greens,5.0
-2026-10-23,Girod Street,Roots,10.0
-2026-10-23,Magazine,NOLA Greens,10.0
-2026-10-23,Magazine,Pure Greens,6.0
-2026-10-23,Magazine,Roots,10.0
-2026-10-24,Girod Street,NOLA Greens,5.0
-2026-10-24,Girod Street,Pure Greens,5.0
-2026-10-24,Girod Street,Roots,1.0
-2026-10-24,Magazine,NOLA Greens,11.0
-2026-10-24,Magazine,Pure Greens,5.0
-2026-10-24,Magazine,Roots,7.0
-2026-10-25,Girod Street,NOLA Greens,6.0
-2026-10-25,Girod Street,Roots,7.0
-2026-10-25,Magazine,NOLA Greens,2.0
-2026-10-25,Magazine,Pure Greens,3.0
-2026-10-25,Magazine,Roots,9.0
-2026-10-25,Magazine,Wellness Kit,1.0
-2026-10-26,Girod Street,NOLA Greens,3.0
-2026-10-26,Girod Street,Pure Greens,8.0
-2026-10-26,Girod Street,Roots,12.0
-2026-10-26,Girod Street,Wellness Kit,2.0
-2026-10-26,Magazine,NOLA Greens,4.0
-2026-10-26,Magazine,Pure Greens,2.0
-2026-10-26,Magazine,Roots,15.0
-2026-10-26,Magazine,Wellness Kit,1.0
-2026-10-27,Girod Street,NOLA Greens,2.0
-2026-10-27,Girod Street,Pure Greens,2.0
-2026-10-27,Girod Street,Roots,4.0
-2026-10-27,Magazine,NOLA Greens,5.0
-2026-10-27,Magazine,Pure Greens,2.0
-2026-10-27,Magazine,Roots,10.0
-2026-10-28,Girod Street,NOLA Greens,8.0
-2026-10-28,Girod Street,Pure Greens,7.0
-2026-10-28,Girod Street,Roots,1.0
-2026-10-28,Magazine,NOLA Greens,5.0
-2026-10-28,Magazine,Pure Greens,4.0
-2026-10-28,Magazine,Roots,6.0
-2026-10-29,Girod Street,NOLA Greens,6.0
-2026-10-29,Girod Street,Pure Greens,4.0
-2026-10-29,Girod Street,Roots,9.0
-2026-10-29,Magazine,NOLA Greens,5.0
-2026-10-29,Magazine,Pure Greens,4.0
-2026-10-29,Magazine,Roots,13.0
 2026-10-30,Girod Street,NOLA Greens,9.0
 2026-10-30,Girod Street,Pure Greens,2.0
 2026-10-30,Girod Street,Roots,8.0
@@ -329,8 +285,43 @@ date,location,item,qty
 2026-12-16,Girod Street,Roots,7.0
 2026-12-16,Magazine,NOLA Greens,6.0
 2026-12-16,Magazine,Pure Greens,2.0
-2026-12-17,Girod Street,NOLA Greens,3.0
+2026-12-17,Girod Street,NOLA Greens,7.0
 2026-12-17,Girod Street,Pure Greens,1.0
 2026-12-17,Girod Street,Roots,6.0
-2026-12-17,Magazine,NOLA Greens,5.0
+2026-12-17,Magazine,NOLA Greens,9.0
 2026-12-17,Magazine,Pure Greens,2.0
+2026-12-17,Magazine,Roots,4.0
+2026-12-17,Magazine,Wellness Kit,2.0
+2026-12-18,Girod Street,NOLA Greens,2.0
+2026-12-18,Girod Street,Pure Greens,4.0
+2026-12-18,Girod Street,Roots,5.0
+2026-12-18,Magazine,NOLA Greens,5.0
+2026-12-18,Magazine,Pure Greens,6.0
+2026-12-18,Magazine,Roots,9.0
+2026-12-19,Girod Street,NOLA Greens,1.0
+2026-12-19,Girod Street,Pure Greens,1.0
+2026-12-19,Girod Street,Roots,4.0
+2026-12-19,Magazine,NOLA Greens,2.0
+2026-12-19,Magazine,Pure Greens,1.0
+2026-12-19,Magazine,Roots,3.0
+2026-12-20,Girod Street,NOLA Greens,1.0
+2026-12-20,Girod Street,Pure Greens,5.0
+2026-12-20,Girod Street,Roots,5.0
+2026-12-20,Magazine,NOLA Greens,7.0
+2026-12-20,Magazine,Pure Greens,4.0
+2026-12-20,Magazine,Roots,7.0
+2026-12-21,Girod Street,NOLA Greens,2.0
+2026-12-21,Girod Street,Roots,3.0
+2026-12-21,Magazine,NOLA Greens,4.0
+2026-12-21,Magazine,Pure Greens,5.0
+2026-12-21,Magazine,Roots,8.0
+2026-12-22,Girod Street,NOLA Greens,1.0
+2026-12-22,Girod Street,Pure Greens,2.0
+2026-12-22,Magazine,NOLA Greens,4.0
+2026-12-22,Magazine,Pure Greens,5.0
+2026-12-22,Magazine,Roots,10.0
+2026-12-23,Girod Street,NOLA Greens,1.0
+2026-12-23,Girod Street,Pure Greens,1.0
+2026-12-23,Magazine,NOLA Greens,4.0
+2026-12-23,Magazine,Pure Greens,4.0
+2026-12-23,Magazine,Roots,9.0
